@@ -44,7 +44,7 @@ Add LoomEx to your `mix.exs`:
 
 ```elixir
 # From GitHub
-{:loom_ex, github: "knowecon/loom_ex"}
+{:loom_ex, github: "lulucatdev/loom_ex"}
 
 # Or as a path dependency during development
 {:loom_ex, path: "../loom_ex"}
